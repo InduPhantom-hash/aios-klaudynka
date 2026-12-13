@@ -2,6 +2,18 @@
 
 ![AIOS Klaudynka](assets/aios-klaudynka-banner.jpg)
 
+Klaudynka pomaga wrócić do projektu w nowej rozmowie z AI. Decyzje, zadania i notatki zostają w Twoich plikach, więc możesz zmienić model i dalej korzystać z tych samych ustaleń.
+
+## Wypróbuj na przykładzie kampanii
+
+1. **Zapisz ustalenia.** Na koniec pracy poproś Klaudynkę, żeby zapisała, do kogo kierujesz kampanię, dlaczego i co jeszcze wymaga decyzji.
+2. **Wróć do projektu.** W nowej rozmowie zapytaj „Na czym stanęliśmy? Co mogę zrobić, zanim dostanę zgodę na budżet?”.
+3. **Sprawdź źródło.** Poproś „Pokaż mi notatkę, w której uzasadniliśmy wybór grupy odbiorców”.
+
+Zobacz [przykładowy profil menedżera marketingu](docs/przyklady/marketing-manager.md) lub przejdź do [instalacji](#instalacja).
+
+## Jak to działa
+
 Klaudynka przechowuje wiedzę, profil i zadania w plikach Markdown. Lokalny RAG wyszukuje fragmenty notatek po znaczeniu, korzystając z LanceDB i embeddingów BGE-M3. Źródłem prawdy pozostają pliki, a model AI możesz zmienić bez przenoszenia wiedzy.
 
 **Stan: 0.8.0 (release).** 18 skilli uniwersalnych z jednolitym prefiksem `aios-` w ramach jednego głównego pluginu `aios`. Zakres: nowe instalacje. Wycofano `aios-meta` (funkcjonalności higieny i diagnostyki w pełni przejęte przez `aios-kustosz` oraz `aios-doctor`).
